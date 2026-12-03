@@ -248,6 +248,11 @@ class xvmpConfFormGUI extends xvmpFormGUI
         $input->setInfo($this->pl->confTxt(xvmpConf::F_DOWNLOAD_BUTTON . '_info'));
         $this->addItem($input);
 
+        // Activate Download Button
+        $activate_download_option = new ilCheckboxInputGUI($this->pl->confTxt(xvmpConf::F_ACTIVATE_DOWNLOAD_OPTION), xvmpConf::F_ACTIVATE_DOWNLOAD_OPTION);
+        $activate_download_option->setInfo($this->pl->confTxt(xvmpConf::F_ACTIVATE_DOWNLOAD_OPTION . '_info'));
+        $this->addItem($activate_download_option);
+
         // Streaming Button
         $input = new ilCheckboxInputGUI($this->pl->confTxt(xvmpConf::F_STREAMING_BUTTON), xvmpConf::F_STREAMING_BUTTON);
         $input->setInfo($this->pl->confTxt(xvmpConf::F_STREAMING_BUTTON . '_info'));

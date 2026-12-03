@@ -69,6 +69,8 @@ conf_disable_verify_peer#:#Disable Peer Verification
 conf_disable_verify_peer_info#:#Deactivates the verification of the SSL certificate owner when communicating with the VIMP server.
 conf_default_publication#:#Default access
 conf_default_publication_info#:#Select default access of videos during upload
+conf_activate_download_option#:#Enable the “Allow Download” Checkbox
+conf_activate_download_option_info#:#Adds a field to the upload and edit forms that enables/disables the ‘Download’ option on the VIMP server.
 msg_success#:#Changes saved successfully.
 selection#:#Selection
 all#:#Yes, all
@@ -238,3 +240,5 @@ trac_learning_progress_tbl_header#:#Learning Progress of:
 conf_curl_timeout#:#CURL Timeout
 conf_curl_timeout_info#:#Timeout in milliseconds for CURL requests
 info#:#Info
+enable_download#:#Allow Download
+enable_download_info#:#Enables/disables the “Download” option on the VIMP server.

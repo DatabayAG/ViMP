@@ -69,6 +69,8 @@ conf_disable_verify_peer#:#Peer-Verifizierung deaktivieren
 conf_disable_verify_peer_info#:#Deaktiviert für die Kommunikation mit VIMP die Verifizierung des Zertifikat-Herstellers.
 conf_default_publication#:#Voreingestellter Zugriff
 conf_default_publication_info#:#Vorauswahl des Feldes "Zugriff" beim Upload
+conf_activate_download_option#:#Feld "Download erlauben" aktivieren
+conf_activate_download_option_info#:#Fügt dem Upload- und dem Bearbeitungsformular ein Feld hinzu, das die 'Download' Option auf dem VIMP Server aktiviert/deaktiviert.
 msg_success#:#Änderungen erfolgreich gespeichert.
 selection#:#Auswahl
 all#:#Ja, alle
@@ -238,3 +240,5 @@ trac_learning_progress_tbl_header#:#Lernfortschritt von:
 conf_curl_timeout#:#CURL Timeout
 conf_curl_timeout_info#:#Timeout in Millisekunden
 info#:#Info
+enable_download#:#Download erlauben
+enable_download_info#:#Aktiviert/Deaktiviert die 'Download' Option auf dem VIMP Server.
