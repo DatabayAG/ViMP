@@ -56,6 +56,10 @@ class xvmpEditVideoFormGUI extends xvmpVideoFormGUI
             if (xvmp::ViMPVersionGreaterEquals('4.4.1')) {
                 $this->addSubtitleInput();
             }
+
+            if (xvmp::ViMPVersionGreaterEquals('6.5.0')) {
+                $this->addEnableDownloadInput();
+            }
         }
     }
 

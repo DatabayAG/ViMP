@@ -286,6 +286,17 @@ abstract class xvmpVideoFormGUI extends xvmpFormGUI
         return $options;
     }
 
+    protected function addEnableDownloadInput(): void
+    {
+        if (xvmpConf::getConfig(xvmpConf::F_ACTIVATE_DOWNLOAD_OPTION)) {
+            $input = new ilCheckboxInputGUI(
+                $this->pl->txt(xvmpMedium::F_ENABLE_DOWNLOAD),
+                xvmpMedium::F_ENABLE_DOWNLOAD,
+            );
+            $this->addItem($input);
+        }
+    }
+
     /**
      * @return bool
      */
@@ -362,6 +373,7 @@ abstract class xvmpVideoFormGUI extends xvmpFormGUI
             case xvmpMedium::F_TAGS:
             case xvmpMedium::F_MEDIAPERMISSIONS:
             case xvmpMedium::F_THUMBNAIL:
+            case xvmpMedium::F_ENABLE_DOWNLOAD:
                 return $post_var;
             default:
                 if (in_array($post_var, array_map(function (array $field) {

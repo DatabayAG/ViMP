@@ -63,6 +63,7 @@ class xvmpConf extends ActiveRecord
 
     public const F_EMBED_PLAYER = 'embed_player';
     public const F_DOWNLOAD_BUTTON = 'download_button';
+    public const F_ACTIVATE_DOWNLOAD_OPTION = 'activate_download_option';
     public const F_STREAMING_BUTTON = 'streaming_button';
     public const F_VIEWS = 'views';
     public const MEDIA_PERMISSION_OFF = 0;
