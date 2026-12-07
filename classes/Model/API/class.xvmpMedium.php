@@ -50,6 +50,7 @@ class xvmpMedium extends xvmpObject
     public const F_CATEGORIES = 'categories';
     public const F_SUBTITLES = 'subtitles';
     public const F_USER_MEDIA = 'xvmpUserMedia';
+    public const F_ENABLE_DOWNLOAD = 'enable_download';
 
     public static array $published_id_mapping = array(
         'public' => "0",
@@ -108,7 +109,8 @@ class xvmpMedium extends xvmpObject
     protected int $count_views_api = 0;
     protected int $count_views = 0;
     protected int $count_chapters = 0;
-
+    protected bool $enable_download;
+    protected bool $enable_download_for_users;
 
     /**
      * @param null  $ilObjUser
